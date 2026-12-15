@@ -1,5 +1,6 @@
 import { ConsultingServicePage } from "@/components/ConsultingServicePage";
 import securityAudit from "@/assets/security-audit.png";
+import { CyberSections } from "@/components/CyberSections";
 
 const Ciberseguridad = () => {
   return (
@@ -8,6 +9,7 @@ const Ciberseguridad = () => {
       title="Ciberseguridad para Pymes"
       subtitle="Prevenga el ataque y sepa exactamente a quién llamar el día que ocurra"
       heroImage={securityAudit}
+      extraSections={<CyberSections />}
       seoKeywords={["ciberseguridad pymes", "ciberseguridad gestionada", "plan de respuesta a incidentes", "protección contra ransomware", "phishing"]}
       description="Las pymes son un objetivo habitual de ciberataques: suelen tener menos defensas que una gran empresa y la misma información valiosa. Un solo correo engañoso o una contraseña robada puede dejar equipos parados, datos secuestrados y clientes sin respuesta. En Mingroup protegemos sus equipos, su correo y sus copias de seguridad, y lo acompañamos con un plan claro de respuesta para que, si ocurre un incidente, cada persona sepa qué hacer y a quién avisar."
       benefits={[

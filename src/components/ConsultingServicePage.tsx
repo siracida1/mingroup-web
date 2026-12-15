@@ -17,6 +17,7 @@ interface ConsultingServicePageProps {
   heroImage?: string;
   youtubeVideoId?: string;
   seoKeywords?: string[];
+  extraSections?: React.ReactNode;
 }
 
 export const ConsultingServicePage = ({
@@ -29,7 +30,8 @@ export const ConsultingServicePage = ({
   norm,
   heroImage,
   youtubeVideoId,
-  seoKeywords = []
+  seoKeywords = [],
+  extraSections
 }: ConsultingServicePageProps) => {
   const pageTitle = norm ? `${title} ${norm} | MG Consultoría` : `${title} | MG Consultoría`;
   const metaDescription = `${description.substring(0, 155)}...`;
@@ -198,6 +200,7 @@ export const ConsultingServicePage = ({
         </div>
       </section>
 
+        {extraSections}
         <Footer />
         <BackToHome />
       </div>
