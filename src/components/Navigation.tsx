@@ -232,7 +232,7 @@ export const Navigation = () => {
                             <div className="text-sm font-medium leading-relaxed">{t('nav.auditorIntegrated')}</div>
                           </NavigationMenuLink>
                         </Link>
-                        <Link to="/cursos/sistemas-gestion-calidad">
+                        <Link to="/cursos/sistemas-gestion-calidad-iso-9001">
                           <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                             <div className="text-sm font-medium leading-relaxed">{t('nav.qualityManagement')}</div>
                           </NavigationMenuLink>

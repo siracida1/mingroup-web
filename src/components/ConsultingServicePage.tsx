@@ -111,7 +111,7 @@ export const ConsultingServicePage = ({
           <>
             <ParallaxLayer className="absolute inset-0" speed={0.2}>
               <div
-                className="absolute inset-0 opacity-[0.08] dark:opacity-[0.12]"
+                className="absolute inset-0 opacity-[0.45] dark:opacity-[0.5]"
                 style={{
                   backgroundImage: `url(${heroImage})`,
                   backgroundSize: 'cover',
@@ -119,11 +119,12 @@ export const ConsultingServicePage = ({
                 }}
               />
             </ParallaxLayer>
-            <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-black to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-white/25 dark:from-black/25 to-transparent" />
           </>
         )}
         <div className="container mx-auto px-6 relative z-10">
-          <div className="max-w-3xl">
+          <div className={heroImage ? "grid md:grid-cols-2 gap-12 items-center" : ""}>
+          <div className={heroImage ? "" : "max-w-3xl"}>
             {norm && (
               <div className={`inline-flex items-center ${badgeClasses[theme]} text-white text-xs font-semibold tracking-wide uppercase px-3 py-1.5 rounded-full mb-5`}>
                 {norm}
@@ -131,6 +132,14 @@ export const ConsultingServicePage = ({
             )}
             <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-5 text-[#1d1d1f] dark:text-white">{title}</h1>
             <p className="text-xl md:text-2xl text-[#6e6e73] dark:text-[#a1a1a6]">{subtitle}</p>
+          </div>
+          {heroImage && (
+            <img
+              src={heroImage}
+              alt={title}
+              className="w-full aspect-[4/3] object-cover rounded-[28px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.3)]"
+            />
+          )}
           </div>
         </div>
       </section>

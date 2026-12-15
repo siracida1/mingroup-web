@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { LanguageProvider } from "./contexts/LanguageContext";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import { Navigate } from "react-router-dom";
 import RedOficinas from "./pages/RedOficinas";
 import RedMGConsultores from "./pages/RedMGConsultores";
 import FranquiciasExpansion from "./pages/FranquiciasExpansion";
@@ -152,6 +153,7 @@ const App = () => (
             
             {/* Rutas de Cursos */}
             <Route path="/cursos/auditor-interno-integrado" element={<AuditorInternoIntegrado />} />
+            <Route path="/cursos/sistemas-gestion-calidad" element={<Navigate to="/cursos/sistemas-gestion-calidad-iso-9001" replace />} />
             <Route path="/cursos/sistemas-gestion-calidad-iso-9001" element={<SistemasGestionCalidad />} />
             <Route path="/cursos/tecnico-especialista-calidad" element={<TecnicoEspecialistaCalidad />} />
             <Route path="/cursos/auditor-interno-iso-9001" element={<AuditorInternoISO9001 />} />

@@ -134,11 +134,11 @@ export const CourseDetailPage = ({
           <>
             <ParallaxLayer className="absolute inset-0" speed={0.2}>
               <div
-                className="absolute inset-0 bg-cover bg-center opacity-[0.08] dark:opacity-[0.12]"
+                className="absolute inset-0 bg-cover bg-center opacity-[0.45] dark:opacity-[0.5]"
                 style={{ backgroundImage: `url(${heroImage})` }}
               />
             </ParallaxLayer>
-            <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-black to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-white/25 dark:from-black/25 to-transparent" />
           </>
         )}
         <div className="container mx-auto px-6 relative z-10">
