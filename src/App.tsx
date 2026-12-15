@@ -17,6 +17,7 @@ import ISO45001 from "./pages/consultoria/ISO45001";
 import ISO22000 from "./pages/consultoria/ISO22000";
 import FSSC22000 from "./pages/consultoria/FSSC22000";
 import ISO27001 from "./pages/consultoria/ISO27001";
+import Ciberseguridad from "./pages/consultoria/Ciberseguridad";
 import ISO50001 from "./pages/consultoria/ISO50001";
 import ISO31000 from "./pages/consultoria/ISO31000";
 import ISO37001 from "./pages/consultoria/ISO37001";
@@ -105,6 +106,7 @@ const App = () => (
             <Route path="/consultoria/iso-22000" element={<ISO22000 />} />
             <Route path="/consultoria/fssc-22000" element={<FSSC22000 />} />
             <Route path="/consultoria/iso-27001" element={<ISO27001 />} />
+            <Route path="/consultoria/ciberseguridad" element={<Ciberseguridad />} />
             <Route path="/consultoria/iso-50001" element={<ISO50001 />} />
             <Route path="/consultoria/iso-31000" element={<ISO31000 />} />
             <Route path="/consultoria/iso-37001" element={<ISO37001 />} />

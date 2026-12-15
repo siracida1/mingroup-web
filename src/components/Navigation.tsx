@@ -142,6 +142,11 @@ export const Navigation = () => {
                       <li className="space-y-6">
                         <div>
                           <h4 className="text-xs font-semibold text-primary mb-3 px-3">{t('nav.category.cyber')}</h4>
+                          <Link to="/consultoria/ciberseguridad">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">Ciberseguridad para Pymes</div>
+                            </NavigationMenuLink>
+                          </Link>
                           <Link to="/consultoria/iso-27001">
                             <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                               <div className="text-sm font-medium leading-relaxed">{t('nav.iso27001')}</div>
