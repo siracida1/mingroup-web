@@ -4,6 +4,11 @@ import { StaggerGroup, StaggerItem } from "@/components/motion/Reveal3D";
 import { Tilt3D } from "@/components/motion/Tilt3D";
 import { useToast } from "@/hooks/use-toast";
 import { sendToFormspree } from "@/lib/formspree";
+import imgLogistica from "@/assets/cadena-suministro.png";
+import imgInmobiliaria from "@/assets/office-team.jpg";
+import imgGestoria from "@/assets/business-team.jpg";
+import imgAutonomo from "@/assets/consultant-professional.png";
+import imgEquipo from "@/assets/inteligencia-artificial-2.png";
 
 const CALENDAR_URL =
   "https://calendar.google.com/calendar/appointments/schedules/AcZssZ29XDWWAVMJTaleKusttw1mpSPDxPo2wdUcKMVVgrvWGaGReqFR4G7AGGI8qJ_AODP2nW2vx4xY?gv=true";
@@ -34,24 +39,28 @@ const sectors = [
   {
     icon: Truck,
     name: "Logística y transporte",
+    image: imgLogistica,
     risk: "Un equipo bloqueado detiene la carga, los albaranes y la comunicación con clientes y transportistas.",
     help: "Protegemos equipos y correo, verificamos las copias y dejamos definido quién decide qué se apaga y a quién se avisa.",
   },
   {
     icon: Building2,
     name: "Inmobiliarias",
+    image: imgInmobiliaria,
     risk: "La cartera de clientes, contratos y documentos de identidad es un objetivo valioso y su filtración obliga a dar explicaciones.",
     help: "Controlamos accesos, ciframos portátiles y móviles y preparamos el procedimiento de aviso de brechas.",
   },
   {
     icon: Briefcase,
     name: "Gestorías y despachos",
+    image: imgGestoria,
     risk: "Los certificados digitales y los datos de muchos clientes se concentran en pocas personas y equipos.",
     help: "Ordenamos la custodia de certificados, reforzamos el correo con doble factor y documentamos el cumplimiento de protección de datos.",
   },
   {
     icon: User,
     name: "Autónomos y pequeños negocios",
+    image: imgAutonomo,
     risk: "Un solo móvil u ordenador concentra la facturación, la banca y los clientes.",
     help: "Aplicamos lo esencial: contraseñas, doble factor, copias y una guía clara de qué hacer ante un fraude.",
   },
@@ -149,18 +158,37 @@ export const CyberSections = () => {
             {sectors.map((s) => (
               <StaggerItem key={s.name}>
                 <Tilt3D max={6} className="h-full">
-                  <div className="h-full rounded-3xl bg-[#f5f5f7] dark:bg-[#1d1d1f] border border-black/5 dark:border-white/10 p-8">
+                  <div className="h-full rounded-3xl bg-[#f5f5f7] dark:bg-[#1d1d1f] border border-black/5 dark:border-white/10 overflow-hidden">
+                    <img src={s.image} alt={s.name} loading="lazy" className="w-full h-44 object-cover" />
+                    <div className="p-8">
                     <div className="w-12 h-12 rounded-2xl bg-[#0071e3] flex items-center justify-center mb-5">
                       <s.icon className="w-6 h-6 text-white" />
                     </div>
                     <h3 className="text-xl font-semibold tracking-tight text-[#1d1d1f] dark:text-white mb-3">{s.name}</h3>
                     <p className="text-sm text-[#6e6e73] dark:text-[#a1a1a6] mb-3"><span className="font-semibold text-[#1d1d1f] dark:text-white">El riesgo: </span>{s.risk}</p>
                     <p className="text-sm text-[#6e6e73] dark:text-[#a1a1a6]"><span className="font-semibold text-[#0071e3]">Qué hacemos: </span>{s.help}</p>
+                    </div>
                   </div>
                 </Tilt3D>
               </StaggerItem>
             ))}
           </StaggerGroup>
+        </div>
+      </section>
+
+      {/* Banda visual */}
+      <section className="py-24 bg-white dark:bg-black">
+        <div className="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center max-w-6xl">
+          <img src={imgEquipo} alt="Protección y monitorización de la seguridad de su empresa" loading="lazy" className="rounded-[28px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.25)] w-full" />
+          <div>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-[#1d1d1f] dark:text-white mb-4">Protección antes, respuesta durante</h2>
+            <p className="text-lg text-[#6e6e73] dark:text-[#a1a1a6] mb-4">Un seguro paga después del golpe. Nosotros trabajamos para que el golpe no llegue y, si llega, para que tu equipo sepa qué hacer en los primeros minutos.</p>
+            <ul className="space-y-2 text-[#6e6e73] dark:text-[#a1a1a6]">
+              <li>• Equipos y correo protegidos</li>
+              <li>• Copias que se prueban de verdad</li>
+              <li>• Un plan escrito y una persona de contacto con nombre</li>
+            </ul>
+          </div>
         </div>
       </section>
 

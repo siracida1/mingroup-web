@@ -7,6 +7,7 @@ import { Statistics } from "@/components/Statistics";
 import { AutomationSummary } from "@/components/AutomationSummary";
 import { CertifiersCarousel } from "@/components/CertifiersCarousel";
 import { Contact } from "@/components/Contact";
+import { CyberHome } from "@/components/CyberHome";
 import { Footer } from "@/components/Footer";
 import { BackToHome } from "@/components/BackToHome";
 import { SEOHead, organizationSchema, consultingServicesSchema, faqSchema } from "@/components/SEOHead";
@@ -82,6 +83,9 @@ const Index = () => {
             <About />
           </section>
           
+          {/* Ciberseguridad para pymes */}
+          <CyberHome />
+
           {/* Software - Soluciones tecnológicas */}
           <section aria-labelledby="software-heading">
             <SoftwareSummary />
