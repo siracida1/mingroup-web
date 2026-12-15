@@ -12,14 +12,14 @@ export default function DesarrolloSoftware() {
       {/* Hero Section */}
       <section className="relative py-24 md:py-32 bg-white dark:bg-black overflow-hidden">
         <div
-          className="absolute inset-0 opacity-[0.08] dark:opacity-[0.12]"
+          className="absolute inset-0 opacity-[0.45] dark:opacity-[0.5]"
           style={{
             backgroundImage: `url(${desarrolloMedida})`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-black to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-white/10 dark:from-black/10 to-transparent" />
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-5 text-[#1d1d1f] dark:text-white">

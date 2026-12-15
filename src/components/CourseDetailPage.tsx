@@ -138,7 +138,7 @@ export const CourseDetailPage = ({
                 style={{ backgroundImage: `url(${heroImage})` }}
               />
             </ParallaxLayer>
-            <div className="absolute inset-0 bg-gradient-to-t from-white/25 dark:from-black/25 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-white/10 dark:from-black/10 to-transparent" />
           </>
         )}
         <div className="container mx-auto px-6 relative z-10">

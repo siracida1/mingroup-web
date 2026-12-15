@@ -8,6 +8,6 @@ export const HeroBackdrop = ({ image }: { image: string }) => (
         style={{ backgroundImage: `url(${image})`, backgroundSize: "cover", backgroundPosition: "center" }}
       />
     </ParallaxLayer>
-    <div className="absolute inset-0 bg-gradient-to-t from-white/25 dark:from-black/25 to-transparent" />
+    <div className="absolute inset-0 bg-gradient-to-t from-white/10 dark:from-black/10 to-transparent" />
   </>
 );
