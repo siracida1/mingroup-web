@@ -12,6 +12,7 @@ import { Building2, Mail, Phone, User, MessageSquare } from "lucide-react";
 import contactBackground from "@/assets/contact-background.webp";
 import { ParallaxLayer } from "@/components/motion/ParallaxLayer";
 import { sendToFormspree } from "@/lib/formspree";
+import contactTeam from "@/assets/office-team.jpg";
 
 const Inscripcion = () => {
   const { toast } = useToast();
@@ -132,6 +133,21 @@ const Inscripcion = () => {
       {/* Form Section */}
       <section className="py-24 md:py-32 px-4">
         <div className="container mx-auto max-w-4xl">
+          <div className="grid md:grid-cols-2 gap-8 items-center mb-12">
+            <img
+              src={contactTeam}
+              alt="Equipo de Mingroup atendiendo a un cliente"
+              className="w-full h-72 md:h-80 object-cover rounded-[28px] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.25)]"
+            />
+            <div>
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground mb-3">Hablemos de tu proyecto</h2>
+              <p className="text-muted-foreground mb-5">Cuéntanos qué necesitas y un asesor de Mingroup te responderá a la brevedad.</p>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-center gap-2"><Phone className="w-4 h-4 text-primary" /> <a href="https://wa.me/34614239420" target="_blank" rel="noopener noreferrer" className="hover:text-primary">+34 614 23 94 20</a></li>
+                <li className="flex items-center gap-2"><Mail className="w-4 h-4 text-primary" /> <a href="mailto:info@mingroup.online" className="hover:text-primary">info@mingroup.online</a></li>
+              </ul>
+            </div>
+          </div>
           <form onSubmit={handleSubmit} className="space-y-8 bg-card p-8 md:p-12 rounded-3xl border border-black/5 dark:border-white/10 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)]">
 
             {/* Personal Information */}

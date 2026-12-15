@@ -18,6 +18,14 @@ import ISO22000 from "./pages/consultoria/ISO22000";
 import FSSC22000 from "./pages/consultoria/FSSC22000";
 import ISO27001 from "./pages/consultoria/ISO27001";
 import Ciberseguridad from "./pages/consultoria/Ciberseguridad";
+import ISO20000 from "./pages/consultoria/ISO20000";
+import ISO13485 from "./pages/consultoria/ISO13485";
+import ISO21001 from "./pages/consultoria/ISO21001";
+import ISO26000 from "./pages/consultoria/ISO26000";
+import ISO14064 from "./pages/consultoria/ISO14064";
+import HACCP from "./pages/consultoria/HACCP";
+import RGPD from "./pages/consultoria/RGPD";
+import ENS from "./pages/consultoria/ENS";
 import ISO50001 from "./pages/consultoria/ISO50001";
 import ISO31000 from "./pages/consultoria/ISO31000";
 import ISO37001 from "./pages/consultoria/ISO37001";
@@ -107,6 +115,14 @@ const App = () => (
             <Route path="/consultoria/fssc-22000" element={<FSSC22000 />} />
             <Route path="/consultoria/iso-27001" element={<ISO27001 />} />
             <Route path="/consultoria/ciberseguridad" element={<Ciberseguridad />} />
+            <Route path="/consultoria/iso-20000-1" element={<ISO20000 />} />
+            <Route path="/consultoria/iso-13485" element={<ISO13485 />} />
+            <Route path="/consultoria/iso-21001" element={<ISO21001 />} />
+            <Route path="/consultoria/iso-26000" element={<ISO26000 />} />
+            <Route path="/consultoria/iso-14064" element={<ISO14064 />} />
+            <Route path="/consultoria/haccp" element={<HACCP />} />
+            <Route path="/consultoria/rgpd-proteccion-datos" element={<RGPD />} />
+            <Route path="/consultoria/ens" element={<ENS />} />
             <Route path="/consultoria/iso-50001" element={<ISO50001 />} />
             <Route path="/consultoria/iso-31000" element={<ISO31000 />} />
             <Route path="/consultoria/iso-37001" element={<ISO37001 />} />

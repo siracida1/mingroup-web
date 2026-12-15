@@ -47,6 +47,16 @@ export const Navigation = () => {
                               <div className="text-sm font-medium leading-relaxed">{t('nav.iso9001')}</div>
                             </NavigationMenuLink>
                           </Link>
+                          <Link to="/consultoria/iso-13485">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ISO 13485 · Productos Sanitarios</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/iso-21001">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ISO 21001 · Organizaciones Educativas</div>
+                            </NavigationMenuLink>
+                          </Link>
                           <Link to="/consultoria/iso-17025">
                             <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                               <div className="text-sm font-medium leading-relaxed">{t('nav.iso17025')}</div>
@@ -63,6 +73,16 @@ export const Navigation = () => {
                           <Link to="/consultoria/iso-14001">
                             <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                               <div className="text-sm font-medium leading-relaxed">{t('nav.iso14001')}</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/iso-14064">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ISO 14064 · Huella de Carbono</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/iso-26000">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ISO 26000 · Responsabilidad Social</div>
                             </NavigationMenuLink>
                           </Link>
                           <Link to="/consultoria/iso-50001">
@@ -103,6 +123,11 @@ export const Navigation = () => {
                           <Link to="/consultoria/bpm">
                             <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                               <div className="text-sm font-medium leading-relaxed">{t('nav.bpm')}</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/haccp">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">HACCP / APPCC · Inocuidad Alimentaria</div>
                             </NavigationMenuLink>
                           </Link>
                           <Link to="/consultoria/nom-251">
@@ -155,6 +180,21 @@ export const Navigation = () => {
                           <Link to="/consultoria/iso-27701">
                             <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
                               <div className="text-sm font-medium leading-relaxed">{t('nav.iso27701')}</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/iso-20000-1">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ISO/IEC 20000-1 · Gestión de Servicios TI</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/ens">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">ENS · Esquema Nacional de Seguridad</div>
+                            </NavigationMenuLink>
+                          </Link>
+                          <Link to="/consultoria/rgpd-proteccion-datos">
+                            <NavigationMenuLink className="block p-3 hover:bg-secondary rounded-xl transition-colors duration-150">
+                              <div className="text-sm font-medium leading-relaxed">RGPD · Protección de Datos</div>
                             </NavigationMenuLink>
                           </Link>
                           <Link to="/consultoria/iso-22301">
