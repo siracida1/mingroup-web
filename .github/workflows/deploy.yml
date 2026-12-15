@@ -25,6 +25,11 @@ jobs:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
           VITE_SUPABASE_PROJECT_ID: ${{ secrets.VITE_SUPABASE_PROJECT_ID }}
+      - name: Compilar Director Asociado (se publica en /director)
+        working-directory: director-asociado
+        run: |
+          npm ci
+          npm run build -- --outDir ../dist/director --emptyOutDir
       - name: Publicar dist en la rama produccion (conserva el historial para que Ferozo haga pull)
         run: |
           REPO="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"

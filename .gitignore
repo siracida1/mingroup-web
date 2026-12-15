@@ -27,3 +27,5 @@ dist-ssr
 .env
 .env.*
 *.zip
+director-asociado/node_modules
+director-asociado/dist
