@@ -1,0 +1,47 @@
+# Robots.txt for Mingroup
+User-agent: *
+Allow: /
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Social Media Crawlers
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# AI Search Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap
+Sitemap: https://mingroup.es/sitemap.xml
+
+# Crawl-delay for less important bots
+User-agent: *
+Crawl-delay: 1
+
+# Disallow admin/private areas
+User-agent: *
+Disallow: /api/
+Disallow: /campus-login
+Disallow: /campus-dashboard
